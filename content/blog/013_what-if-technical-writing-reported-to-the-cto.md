@@ -14,7 +14,7 @@ I didn’t have a strong answer, and we moved on.
 Then we passed by the topic again recently, and I just couldn’t get it out of my head.
 As so often happens when I go for a walk, it hit me like a bolt of lightning: I’ve worked exactly that way already!
 
-## The most normal thing in the world
+### The most normal thing in the world
 
 Why couldn’t I remember?
 Maybe because it felt so natural and intuitive and just right that it wasn’t anything special.
@@ -32,7 +32,7 @@ Not at all in a micromanagement kind of way, but out of genuine interest and inv
 That closeness, that exchange, that give-and-take also existed between him and me in my role as a technical writer.
 (Oh my goodness, anyone reading this might think I’m buttering people up and writing a glowing tribute here. But I’m telling you: that’s exactly how it was! And yes, he read this before I published it.)
 
-## What the closeness looked like
+### What the closeness looked like
 
 In practice, it looked like this:
 
@@ -45,7 +45,7 @@ In practice, it looked like this:
 - He pushed me to grow.
   He made me create an account on X (Twitter at the time), and he literally got on my nerves until I learned the basics of Ruby on Rails (he was a fan) — and I actually did it!
 
-## What the closeness made possible
+### What the closeness made possible
 
 The closeness didn’t stay between the two of us.
 Because he took my role seriously, everyone around him did, too.
@@ -58,7 +58,7 @@ For the tech organization, that meant a technical writer who was part of the wor
   Some of them even wanted a crash course on GitHub.
 - The outside world: I wrote blog posts about what we did in tech and showed our culture, pairing up with HR and the CTO.
 
-## A sounding board
+### A sounding board
 
 The closeness also ran the other way.
 Working with so many disciplines gave me a kind of 360° perspective, and he valued that.
@@ -66,7 +66,7 @@ I became a sounding board for him: what do I read between the lines, and how do 
 I was one voice among many.
 The people he stayed in close contact with, from engineering to product to recruiting, each added their piece to his bigger picture, and I was glad to be one of them.
 
-## Worth trying
+### Worth trying
 
 So, should technical writing report to the CTO?
 For me, it felt right, and it worked.
