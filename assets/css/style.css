@@ -2153,6 +2153,50 @@ main {
 
   }
 
+  /* Keep every tag next to the reading time on small screens. Without
+     this, long tags (e.g. "knowledge management") wrap below the date
+     while short ones stay inline. The meta line and all tag pills scale
+     down with the viewport so the longest tag still fits on one line;
+     the floor keeps text readable, and only below ~340px does the tag
+     drop to its own line. */
+  .blog-meta,
+
+  .post-meta {
+
+    font-size: clamp(0.65rem, calc((100vw - 60px) / 29), 0.85rem);
+
+  }
+
+  .blog-meta > time,
+
+  .blog-meta > span,
+
+  .post-meta > time,
+
+  .post-meta > span {
+
+    white-space: nowrap;
+
+  }
+
+  .blog-meta .tag-list,
+
+  .post-meta .tag-list {
+
+    margin-left: 0;
+
+  }
+
+  .tag-pill {
+
+    padding: 2px 6px;
+
+    font-size: clamp(0.62rem, calc((100vw - 60px) / 31), 0.78rem);
+
+    white-space: nowrap;
+
+  }
+
   .site-footer {
 
     padding: 28px 0;
