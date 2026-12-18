@@ -28,7 +28,7 @@ slug: "slug-here"
 - **Headings are `###` only.** No `##`, no `####`, no nesting — post 013 once used `##` and was corrected. If a section needs sub-parts, flatten them into sibling `###` sections instead of nesting.
 - **No bold lead-ins as pseudo-headings** (e.g. `**Knowledge loss.**`). Use a `###` heading or plain prose. Bold inside list items is fine.
 - **Italic lead line**: one line in the pattern "About…", "On…", "Why…" (see 011–013). Uses curly quotes like the body.
-- **No closing question or call to action.** None of the posts end with one.
+- **No closing question or call to action** by default. Exception: 016 deliberately ends on a question that mirrors its question-title, at the author's choice. Ask rather than strip a closing question when it echoes the title.
 - **Tone is personal and reflective, not accusatory.** A post that reads as a list of what others do wrong, or as settling a score, is a defect (the husband-proofreader flagged 014 for exactly this). Lead with what worked or what was learned, state the problem second, and avoid blaming words like "nobody", "always", "red flag", "cynicism". Give the other side a fair hearing ("to be fair…", "I get why this happens").
 - **Keep employers unrecognizable.** The author still works at the company in many stories. Don't name specific products, teams or timelines (e.g. "portal", "API team", "years"); describe the pattern generically. When unsure, ask whether a colleague would recognize the story.
 - **Only claim what the author has verified.** Don't characterize books or people she hasn't read or checked (e.g. a book may be named as "one well-known reference", not summarized). Mentioning someone is fine; don't tag or imply endorsement without being asked.
