@@ -1,6 +1,6 @@
 ---
 title: "Talks and publications"
-description: "Talks at betterCode() and JavaLand, and articles on the OTTO Tech Blog and epages Developer Blog, on technical communication, API design, and technical writing."
+description: "Talks at betterCode() and JavaLand, an interview in technische kommunikation, and articles on the OTTO Tech Blog and epages Developer Blog, on technical communication, API design, and technical writing."
 type: "about"
 ---
 
@@ -14,6 +14,7 @@ A selection of where I've spoken and what I've published in the context of techn
 
 ## Publications
 
+- Interviewed by Mathias Maul for his article **[Fundament statt Beiwerk](https://technischekommunikation.info/fileadmin/Dokumente_tk/tk_6-2026/tk626.pdf#page=9)** (p. 9 ff.), in trade magazine technische kommunikation. _Issue 06/2026_
 - **[Why AI hallucinates – and what technical writing can do about it](https://www.otto.de/jobs/en/blogs/techblog/technical-writing-against-ai-hallucination/)**, OTTO Tech Blog. _April 8, 2026_
 - **[Why using API guidelines is a good idea](https://www.otto.de/jobs/en/blogs/techblog/why-using-api-guidelines-is-a-good-idea/)**, OTTO Tech Blog. _July 28, 2023_
 - **[Why it makes sense to introduce a design system](https://developer.epages.com/blog/ux-and-design/why-it-makes-sense-to-introduce-a-design-system/)**, epages Developer Blog. _September 26, 2019_
