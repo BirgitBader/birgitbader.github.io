@@ -11,7 +11,7 @@
     {{ $links := slice }}
     {{ $pages := .Pages }}
     {{ range .Params.essentials }}
-        {{ with index (where $pages "Params.slug" .) 0 }}
+        {{ with index (where $pages "Slug" .) 0 }}
             {{ $links = $links | append (printf `<a href="%s"><em>%s</em></a>` .RelPermalink (.Title | htmlEscape)) }}
         {{ end }}
     {{ end }}

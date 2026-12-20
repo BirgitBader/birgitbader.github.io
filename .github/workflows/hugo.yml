@@ -32,37 +32,45 @@ jobs:
     name: Build
     runs-on: ubuntu-latest
     env:
-      # Gleiche Version wie lokal. "extended" ist zwingend: ohne sie
-      # schlaegt die WebP-Konvertierung der Bilder fehl.
-      HUGO_VERSION: 0.163.3
+      # Gleiche Version wie lokal. Frueher war "extended" zwingend (WebP-
+      # Konvertierung); in 0.172.4 ist es byte-identisch mit dem Standard-
+      # Build, der Dateiname existiert aber weiterhin.
+      HUGO_VERSION: 0.172.4
       # Damit Beitragsdaten dieselbe Zeitzone nutzen wie lokal
       TZ: Europe/Berlin
     steps:
+      # Prueft die Download-Pruefsumme gegen die offizielle Liste des
+      # Releases, bevor das Paket mit sudo installiert wird.
       - name: Install Hugo (extended)
         run: |
-          wget -q -O "${{ runner.temp }}/hugo.deb" \
-            "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb"
-          sudo dpkg -i "${{ runner.temp }}/hugo.deb"
+          cd "${{ runner.temp }}"
+          BASE="https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}"
+          DEB="hugo_extended_${HUGO_VERSION}_linux-amd64.deb"
+          wget -q "${BASE}/${DEB}" "${BASE}/hugo_${HUGO_VERSION}_checksums.txt"
+          grep " ${DEB}\$" "hugo_${HUGO_VERSION}_checksums.txt" | sha256sum -c -
+          sudo dpkg -i "${DEB}"
           hugo version
 
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
       - name: Configure Pages
         id: pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       # Spart Rechenzeit: die skalierten Bilder werden nicht bei jedem
       # Lauf neu erzeugt, solange sich assets/ oder hugo.toml nicht aendern.
       - name: Cache processed images
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: resources/_gen
-          key: hugo-resources-${{ runner.os }}-${{ hashFiles('assets/**', 'hugo.toml') }}
+          # Hugo-Version im Key: nach einem Hugo-Update startet der Cache
+          # frisch, statt Bilder aus der alten Version weiterzuverwenden.
+          key: hugo-resources-${{ runner.os }}-${{ env.HUGO_VERSION }}-${{ hashFiles('assets/**', 'hugo.toml') }}
           restore-keys: |
-            hugo-resources-${{ runner.os }}-
+            hugo-resources-${{ runner.os }}-${{ env.HUGO_VERSION }}-
 
       # base_url kommt aus den Pages-Einstellungen: solange keine eigene
       # Domain hinterlegt ist, ist das birgitbader.github.io — sobald
@@ -76,7 +84,7 @@ jobs:
         run: python3 tests/check_feed.py public
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: ./public
 
@@ -90,4 +98,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

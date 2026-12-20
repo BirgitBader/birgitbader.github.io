@@ -20,7 +20,7 @@
 {{- end -}}
 
 {{- $description := site.Params.description -}}
-{{- with .Params.description -}}
+{{- with .Description -}}
   {{- $description = . -}}
 {{- else -}}
   {{- if not .IsHome -}}
